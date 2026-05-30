@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711975781789",
+    "project_id": "ptj-arena",
+    "storage_bucket": "ptj-arena.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711975781789:android:341e559c7fb8c7f5301b74",
+        "android_client_info": {
+          "package_name": "com.ptjarena.ptjarena"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm_sufNwq8n4NRIJ3asNaMr3ACE2EiLAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

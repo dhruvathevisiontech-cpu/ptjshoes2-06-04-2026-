@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "macos": {
+        "default": {
+          "projectId": "ptj-arena",
+          "appId": "1:711975781789:ios:8aa01b2e6795ac60301b74",
+          "uploadDebugSymbols": true,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ptj-arena",
+          "configurations": {
+            "android": "1:711975781789:android:341e559c7fb8c7f5301b74",
+            "ios": "1:711975781789:ios:8aa01b2e6795ac60301b74"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "ptj-arena",
+          "appId": "1:711975781789:android:341e559c7fb8c7f5301b74",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "ptj-arena",
+          "appId": "1:711975781789:ios:8aa01b2e6795ac60301b74",
+          "uploadDebugSymbols": true,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
